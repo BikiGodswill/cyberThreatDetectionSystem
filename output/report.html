@@ -1,0 +1,61 @@
+
+    <html>
+    <head>
+        <title>Threat Detection Report</title>
+        <style>
+            body { font-family: Arial; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid black; padding: 8px; }
+            th { background-color: #f44336; color: white; }
+        </style>
+    </head>
+    <body>
+        <h1>Threat Detection Report</h1>
+
+        <h2>Detected Threats</h2>
+        <table>
+            <tr>
+                <th>Threat Type</th>
+                <th>IP Address</th>
+                <th>Log Entry</th>
+            </tr>
+    
+        <tr>
+            <td>FAILED_LOGIN</td>
+            <td>192.168.1.10</td>
+            <td>Failed password for admin from 192.168.1.10</td>
+        </tr>
+        
+        <tr>
+            <td>FAILED_LOGIN</td>
+            <td>192.168.1.10</td>
+            <td>Failed password for root from 192.168.1.10</td>
+        </tr>
+        
+        <tr>
+            <td>FAILED_LOGIN</td>
+            <td>192.168.1.10</td>
+            <td>Failed password for user from 192.168.1.10</td>
+        </tr>
+        
+        <tr>
+            <td>PORT_SCAN</td>
+            <td>10.0.0.5</td>
+            <td>nmap scan from 10.0.0.5</td>
+        </tr>
+        
+        <tr>
+            <td>SQL_INJECTION</td>
+            <td>OR 1=1</td>
+            <td>GET /index.php?id=1 OR 1=1</td>
+        </tr>
+        
+        </table>
+
+        <h2>Suspicious IPs</h2>
+        <ul>
+    <li>192.168.1.10 — 3 threats</li>
+        </ul>
+    </body>
+    </html>
+    
